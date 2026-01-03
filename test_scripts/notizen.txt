@@ -1,0 +1,21 @@
+========================================
+        SINNLOSE NOTIZEN
+========================================
+
+Heute ist ein guter Tag für Tests.
+Morgen vielleicht auch.
+
+TODO:
+- Nichts Wichtiges
+- Kaffee trinken
+- Nochmal Kaffee trinken
+
+ERKENNTNISSE:
+1. Code ohne Sinn kann trotzdem laufen
+2. Dateien brauchen Inhalt
+3. Listen sind praktisch
+
+ZITAT DES TAGES:
+"Wer testet, der findet." - Unbekannt
+
+========================================
