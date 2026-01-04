@@ -22,6 +22,18 @@ Test-Repository mit sinnlosen Scripts.
 | `test_scripts/run_tests.sh` | Shell-Script zum Ausführen aller Tests |
 | `colab_setup.ipynb` | Jupyter Notebook für Colab |
 
+### Data Science
+
+| Datei | Beschreibung |
+|-------|--------------|
+| `data_science/exploration.py` | Data exploration & visualization |
+| `data_science/ml_example.py` | Machine Learning examples (sklearn) |
+| `data_science/data_cleaning.py` | Data cleaning & preprocessing |
+| `data_science/statistics_examples.R` | Statistical analysis in R |
+| `data_science/data_science_notebook.ipynb` | Interactive DS notebook |
+| `data_science/datasets/customers.csv` | Customer dataset |
+| `data_science/datasets/timeseries.csv` | Time series dataset |
+
 ## 🔧 Lokale Nutzung
 
 ```bash
