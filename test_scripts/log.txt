@@ -1,0 +1,13 @@
+[2024-01-01 10:00:00] INFO: System gestartet
+[2024-01-01 10:00:01] DEBUG: Konfiguration geladen
+[2024-01-01 10:00:02] INFO: Verbindung hergestellt
+[2024-01-01 10:05:15] WARN: Langsame Antwortzeit erkannt (2.3s)
+[2024-01-01 10:10:30] INFO: Benutzer angemeldet: test_user
+[2024-01-01 10:15:45] DEBUG: Cache aktualisiert
+[2024-01-01 10:20:00] ERROR: Timeout bei externer API
+[2024-01-01 10:20:05] INFO: Retry erfolgreich
+[2024-01-01 10:30:00] INFO: Backup erstellt
+[2024-01-01 11:00:00] INFO: Scheduled Task ausgefuehrt
+[2024-01-01 12:00:00] WARN: Speichernutzung bei 80%
+[2024-01-01 12:30:00] INFO: Cleanup durchgefuehrt
+[2024-01-01 13:00:00] INFO: System laeuft stabil

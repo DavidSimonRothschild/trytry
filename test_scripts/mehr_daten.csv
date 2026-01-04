@@ -1,0 +1,13 @@
+datum,produkt,menge,preis,region
+2024-01-01,Widget,15,9.99,Nord
+2024-01-02,Gadget,8,24.50,Sued
+2024-01-03,Widget,22,9.99,Ost
+2024-01-04,Dingsbums,5,14.75,West
+2024-01-05,Gadget,12,24.50,Nord
+2024-01-06,Widget,18,9.99,Sued
+2024-01-07,Dingsbums,9,14.75,Ost
+2024-01-08,Gadget,6,24.50,West
+2024-01-09,Widget,25,9.99,Nord
+2024-01-10,Dingsbums,11,14.75,Sued
+2024-01-11,Widget,20,9.99,Ost
+2024-01-12,Gadget,14,24.50,West

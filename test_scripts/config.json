@@ -1,0 +1,21 @@
+{
+  "projekt": "trytry",
+  "version": "1.0.0",
+  "beschreibung": "Sinnlose Testdateien",
+  "einstellungen": {
+    "debug": true,
+    "max_versuche": 3,
+    "timeout_sekunden": 30,
+    "sprache": "de"
+  },
+  "farben": ["rot", "gruen", "blau", "gelb"],
+  "benutzer": [
+    {"name": "Test User", "aktiv": true, "punkte": 42},
+    {"name": "Demo Account", "aktiv": false, "punkte": 17}
+  ],
+  "features": {
+    "feature_a": true,
+    "feature_b": false,
+    "feature_c": true
+  }
+}
